@@ -16,10 +16,10 @@
 <h2>活动图（后台用户管理）</h2><br/>
 ![活动图（后台用户管理）](http://qpic.cn/a1YYVBuOa)
 
-<h2>内容建模（静态）</h2><br/>
+<h2>后台内容建模（静态）</h2><br/>
 ![内容建模（静态）](http://qpic.cn/xt4S1HL0w)
 
-<h2>内容建模（动态）</h2><br/>
+<h2>后台内容建模（动态）</h2><br/>
 ![内容建模（动态）1](http://qpic.cn/r7j1tZ0ol)
 ![内容建模（动态）2](http://qpic.cn/YtfiuWriV)
 ![内容建模（动态）3](http://qpic.cn/W6PoHz8a7)
