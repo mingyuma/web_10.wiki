@@ -48,12 +48,10 @@
 ![3](http://b266.photo.store.qq.com/psb?/V10BhPbE2oFFaB/KDNGbU1bxCbOCzKKVwA8.FkTtUlqZnLFguclnp.iY.U!/b/dOyhlZ7rLAAA&bo=IAPlAQAAAAADAOI!)
 
 <h2>后台超文本建模--静态</h2><br>
-![1]
-(http://b267.photo.store.qq.com/psb?/V12o8IQi0CtHKt/nERys4tvDCzBdZn4fTo3rM4eG1beGNYOyFbCsVKRxmw!/b/dKAsMZ*mLAAA&bo=IAOtAQAAAAADAKo!
+![1](http://b267.photo.store.qq.com/psb?/V12o8IQi0CtHKt/nERys4tvDCzBdZn4fTo3rM4eG1beGNYOyFbCsVKRxmw!/b/dKAsMZ*mLAAA&bo=IAOtAQAAAAADAKo!)
 
 <h2>后台超文本建模--动态</h2><br>
-![2]
-http://b268.photo.store.qq.com/psb?/V12o8IQi0CtHKt/Y*YFHcqjjdjliqiq2K5RQrraLBrIleHbBvYJpzPjvtc!/b/dLavwJ.VJgAA&bo=HQVgAgAAAAADAF8!
+![2](http://b268.photo.store.qq.com/psb?/V12o8IQi0CtHKt/Y*YFHcqjjdjliqiq2K5RQrraLBrIleHbBvYJpzPjvtc!/b/dLavwJ.VJgAA&bo=HQVgAgAAAAADAF8!)
 
 <h2>展示建模(静态)</h2><br/>
 
