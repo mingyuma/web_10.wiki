@@ -47,12 +47,6 @@
 <h2>WEB模型</h2><br/>
 ![3](http://b266.photo.store.qq.com/psb?/V10BhPbE2oFFaB/KDNGbU1bxCbOCzKKVwA8.FkTtUlqZnLFguclnp.iY.U!/b/dOyhlZ7rLAAA&bo=IAPlAQAAAAADAOI!)
 
-<h2>后台超文本建模--静态</h2><br>
-![1](http://b267.photo.store.qq.com/psb?/V12o8IQi0CtHKt/nERys4tvDCzBdZn4fTo3rM4eG1beGNYOyFbCsVKRxmw!/b/dKAsMZ*mLAAA&bo=IAOtAQAAAAADAKo!)
-
-<h2>后台超文本建模--动态</h2><br>
-![2](http://b268.photo.store.qq.com/psb?/V12o8IQi0CtHKt/Y*YFHcqjjdjliqiq2K5RQrraLBrIleHbBvYJpzPjvtc!/b/dLavwJ.VJgAA&bo=HQVgAgAAAAADAF8!)
-
 <h2>展示建模(静态)</h2><br/>
 
 ![1](http://b325.photo.store.qq.com/psb?/V11O8F7w3njxnC/L.lMda6UOhmQ76ogRh76zsg1v7hTHfyjg43iuV7Bdqc!/b/dP*vxMEhIAAA&bo=RAF5AQAAAAADABg!)
@@ -114,6 +108,47 @@
 ![17](http://b325.photo.store.qq.com/psb?/V11O8F7w3njxnC/ZWgnDCu7UFSJzCjIDcCT7WduyZIUg*e5P9jLtdRgoHg!/b/dB5cwMEfIAAA&bo=QgKkAQAAAAADAMA!)
 
 ![18](http://b326.photo.store.qq.com/psb?/V11O8F7w3njxnC/GHNEqlGsfJ28o9GBGv6GMOdIlHm7V3ijzB6NyVOMk9Y!/b/dJLuXsI*DwAA&bo=oQGbAQAAAAADAB8!)
+
+<h2>适应性建模(静态)</h2><br/>
+
+![1](http://b323.photo.store.qq.com/psb?/V14NejhW4ObfCv/w16OZmnUtvpGh65CIt86HnkpP05XOMhOEWJYCcxslU0!/b/dNOZjcCJLQAA&bo=IAOtAQAAAAADAKo!)
+
+![2](http://b323.photo.store.qq.com/psb?/V14NejhW4ObfCv/mZvLPHDXKla.ymr1Kbz.FgyQxHZHlxJQWv2bZjzATig!/b/dFySisCyLQAA&bo=IAOxAQAAAAADALY!)
+
+<h2>适应性建模(动态)</h2><br/>
+
+![1](http://b324.photo.store.qq.com/psb?/V14NejhW4ObfCv/vE8jUkwpV5Lmucg36Krt51Ytvw8I4MXH9vi8FInzyqM!/b/dIdVLMFaJwAA&bo=TAUmAgAAAAADAEg!)
+
+![2](http://b324.photo.store.qq.com/psb?/V14NejhW4ObfCv/DctTvfctmUNUhlCOx826zQcE3JUIohAtEnpSb9d*CkI!/b/dNpTLMFfJwAA&bo=TAUmAgAAAAADAEg!)
+
+![3](http://b325.photo.store.qq.com/psb?/V14NejhW4ObfCv/xce.6Rww4gj2bh5Y.ome2IK2wiE0at.1*Pd8yzoIMV4!/b/dNtJwMEkIAAA&bo=TAUmAgAAAAADAEg!)
+
+![4](http://b323.photo.store.qq.com/psb?/V14NejhW4ObfCv/PwBkRwX8N6NbNyRKndHZ8L0BhbHVkq7tBFiAjg7BD8U!/b/dCilk8DFLQAA&bo=TAUmAgAAAAADAEg!)
+
+![5](http://b323.photo.store.qq.com/psb?/V14NejhW4ObfCv/3tCtLnQq0ZDfRsbFIuAxnYh848rkmMUYV1N2gVo5.NU!/b/dF4TicBtLQAA&bo=TAUmAgAAAAADAEg!)
+
+![6](http://b326.photo.store.qq.com/psb?/V14NejhW4ObfCv/sYzwQV*AZQwfySf1TgRWj2z4EfG7qLg57hsrxKipDrc!/b/dEBsV8JFDwAA&bo=TAUmAgAAAAADAEg!)
+
+![7](http://b323.photo.store.qq.com/psb?/V14NejhW4ObfCv/GorhYVnIt.eq08iQxx1oUIqyEnLyoulmHp*83d1f6dA!/b/dK4qksBsKwAA&bo=TAUmAgAAAAADAEg!)
+
+![8](http://b325.photo.store.qq.com/psb?/V14NejhW4ObfCv/*DvibvHkLMJ1XGo6lwlBFe8sAkbBqIrFcfUR8dr3*6w!/b/dNDHu8EqIAAA&bo=TAUmAgAAAAADAEg!)
+
+![9](http://b326.photo.store.qq.com/psb?/V14NejhW4ObfCv/LomVNSyaqqUk.D04tj477cu8AK01vcqEawKY1h1*yFY!/b/dBTdWMJGDwAA&bo=TAUmAgAAAAADAEg!)
+
+![10](http://b326.photo.store.qq.com/psb?/V14NejhW4ObfCv/jUJ9vzficOu2xL1Mg1VIAXOleZMMc4xysMYpqgxVMkE!/b/dAi3UsJBDwAA&bo=TAUmAgAAAAADAEg!)
+
+![11](http://b324.photo.store.qq.com/psb?/V14NejhW4ObfCv/I*Scagzqe.y*obSk.iobCMDSIqhKFc7YowcUazLWCpo!/b/dMW2KsFeJwAA&bo=TAUmAgAAAAADAEg!)
+
+![12](http://b325.photo.store.qq.com/psb?/V14NejhW4ObfCv/PRG5SPViXIkM8SahDZMZ5GmJ5gx*UV9JaavpTxrxVi0!/b/dMmfuMEiIAAA&bo=TAUmAgAAAAADAEg!)
+
+![13](http://b326.photo.store.qq.com/psb?/V14NejhW4ObfCv/k9I*fJgJ4DJCTC5WO7j6aLBpvcq*7wl5If*5s.pW2Wo!/b/dCtSV8JEDwAA&bo=TAUmAgAAAAADAEg!)
+
+
+
+
+
+
+
 
 
 
