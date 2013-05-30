@@ -24,3 +24,16 @@
 ![内容建模（动态）2](http://qpic.cn/YtfiuWriV)
 ![内容建模（动态）3](http://qpic.cn/W6PoHz8a7)
 ![内容建模（动态）4](http://qpic.cn/adxnfkoZ7)
+
+前台用例图（前台功能）：用户注册、登录、购物车管理、商品搜索、用户资料修改、订单管理、评论、退出
+![用例图（前台操作部分）](http://qpic.cn/lh4cQsVZX)
+
+活动图
+![前台整体活动图](http://qpic.cn/iqszN81gr)
+
+内容建模（静态）
+![静态建模（前台类图）](http://qpic.cn/ND9TZzgmV)
+
+内容建模（动态）
+![动态建模1（用户注册状态图）](http://qpic.cn/1oDPLMQds)
+![动态建模2（订单管理状态图）](http://qpic.cn/fAUJSNiiL)
