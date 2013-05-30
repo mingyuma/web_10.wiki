@@ -35,8 +35,9 @@
 ![静态建模（前台类图）](http://qpic.cn/ND9TZzgmV)
 
 <h2>前台内容建模（动态）</h2><br/>
-![动态建模1（用户注册状态图）](http://qpic.cn/1oDPLMQds)
-![动态建模2（订单管理状态图）](http://qpic.cn/fAUJSNiiL)
+用户注册状态图![动态建模1](http://qpic.cn/1oDPLMQds)
+
+订单管理状态图![动态建模2](http://qpic.cn/fAUJSNiiL)
 
 <h2>前台超文本建模--静态</h2><br/>
 ![1](http://b232.photo.store.qq.com/psb?/V10BhPbE2oFFaB/XLc6.Srx5BeUBOh5nfWdpfx20UvKD5k8vG.E7hCNXN4!/b/dB9*S4r0EgAA&bo=IAOwAQAAAAADALc!)
@@ -148,7 +149,6 @@
 ![12](http://b325.photo.store.qq.com/psb?/V14NejhW4ObfCv/PRG5SPViXIkM8SahDZMZ5GmJ5gx*UV9JaavpTxrxVi0!/b/dMmfuMEiIAAA&bo=TAUmAgAAAAADAEg!)
 
 ![13](http://b326.photo.store.qq.com/psb?/V14NejhW4ObfCv/k9I*fJgJ4DJCTC5WO7j6aLBpvcq*7wl5If*5s.pW2Wo!/b/dCtSV8JEDwAA&bo=TAUmAgAAAAADAEg!)
-
 
 
 
