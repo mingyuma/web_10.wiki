@@ -47,6 +47,14 @@
 <h2>WEB模型</h2><br/>
 ![3](http://b266.photo.store.qq.com/psb?/V10BhPbE2oFFaB/KDNGbU1bxCbOCzKKVwA8.FkTtUlqZnLFguclnp.iY.U!/b/dOyhlZ7rLAAA&bo=IAPlAQAAAAADAOI!)
 
+<h2>后台超文本建模--静态</h2><br>
+![1]
+(http://user.qzone.qq.com/740104315/photo/V12o8IQi0CtHKt/NDJ0exgdLDlVp1Fw.OgcoCwxn.YsAAA!/)
+
+<h2>后台超文本建模--动态</h2><br>
+![2]
+(http://user.qzone.qq.com/740104315/photo/V12o8IQi0CtHKt/NDJ0exgdLDhVp1HY2Ichtq*An5UmAAA!/)
+
 <h2>展示建模(静态)</h2><br/>
 
 ![1](http://b325.photo.store.qq.com/psb?/V11O8F7w3njxnC/L.lMda6UOhmQ76ogRh76zsg1v7hTHfyjg43iuV7Bdqc!/b/dP*vxMEhIAAA&bo=RAF5AQAAAAADABg!)
