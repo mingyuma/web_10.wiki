@@ -4,6 +4,23 @@
 内容设计：蒋军<br>
 功能设计：马明宇<br>
 
+<h2>展示设计———前台<br>
+<h2>1.主页面<br>
+![1](http://b266.photo.store.qq.com/psb?/V10BhPbE2oFFaB/p3T.xDgWEctNV7zRPfnDTGtnLY9XjHz1TWv0WHp67gU!/b/dHXojZ48LgAA&bo=IAMJAgAAAAADAA0!)
+
+![2](http://b268.photo.store.qq.com/psb?/V10BhPbE2oFFaB/1qkDVg3EWkyWmlnw.oBnZDagv5HYr4aizDqUnkOFcJU!/b/dM6pwJ*0JwAA&bo=IAMGAgAAAAADAAI!)
+
+<h2>2.注册页面<br>
+![3](http://b267.photo.store.qq.com/psb?/V10BhPbE2oFFaB/KT9Q5yalC*hXpDv9i69WhfWIs.mdSQeSA7CipUyNEBo!/b/dD.2L58oLgAA&bo=7AJEAgAAAAADAI0!)
+
+<h2>3.订单管理页面<br>
+![4](http://b228.photo.store.qq.com/psb?/V10BhPbE2oFFaB/YRX6FG835Sr1xDIRT1.5KKRSunQaZmkwOyri9fphsxQ!/b/dGjo.Ye2BQAA&bo=IAMAAgAAAAADAAQ!)
+
+<h2>4.个人信息页面<br>
+![5](http://b228.photo.store.qq.com/psb?/V10BhPbE2oFFaB/RFfHAGqYMHOz5mEVhVXlgXQGc*xLzR9rZygFkP6dFE8!/b/dEKu7Yf9BQAA&bo=7wIvAgAAAAADAOU!)
+
+<h2>5.购物车管理页面<br>
+![6](http://b232.photo.store.qq.com/psb?/V10BhPbE2oFFaB/b.tPwRGdw8Ten4d5MdngffCyqe4lmjBG82TelG4KgTU!/b/dBETUIrXFgAA&bo=IAMMAgAAAAADAAg!)
 
 ### 功能设计：
 Web功能设计主要关注web应用所支持的行为和功能，功能设计从用户功能设计开始，作为web功能建模的延续，以交互模型和功能模型来描述。<br>
