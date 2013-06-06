@@ -22,10 +22,31 @@
 <h2>5.购物车管理页面<br>
 ![6](http://b232.photo.store.qq.com/psb?/V10BhPbE2oFFaB/b.tPwRGdw8Ten4d5MdngffCyqe4lmjBG82TelG4KgTU!/b/dBETUIrXFgAA&bo=IAMMAgAAAAADAAg!)
 
-<h2>展示设计———前台<br>
+<h2>展示设计———后台<br>
 
 <h2>1.管理员登陆界面<br>
 ![1](http://b227.photo.store.qq.com/psb?/V12o8IQi1S3wgN/l9xWHR3BAKucj97eECd2hQfF7h21uRxmgV2kNuXktzk!/b/dAePU4fsKQAA&bo=PgHRAAAAAAABAMk!)
+
+<h2>2.管理员注册界面<br>
+![2](http://b227.photo.store.qq.com/psb?/V12o8IQi1S3wgN/Bl8aX582uOUlMEP0U8pkKUk4iLDTIyMCFy4SaQ3Xf5U!/b/dH2pWYdLKQAA&bo=WgEBAQAAAAABAHw!)
+
+<h2>1.管理员操作主界面<br>
+![3](http://b268.photo.store.qq.com/psb?/V12o8IQi1S3wgN/y5QLLiOL6CASqVs9fL7gZTh31H7FKTB*VqcTvMUriQ0!/b/dKxTyJ*3JwAA&bo=8gE7AQAAAAABAO4!)
+
+<h2>4.管理员订单管理界面<br>
+![4](http://b227.photo.store.qq.com/psb?/V12o8IQi1S3wgN/Hc4S3p3o.DudLW3VMVmlEYpxhqc8a8pweAvbtArAL3g!/b/dFknWIedKQAA&bo=owFSAQAAAAABANY!)
+
+<h2>5.管理员商标管理界面<br>
+![5](http://b227.photo.store.qq.com/psb?/V12o8IQi1S3wgN/8xlPN7fV8rjzXV2RVYpE.BRQg.X9INsQJxvAtwpHEJs!/b/dM2.XIfnKQAA&bo=rwFSAQAAAAABANo!)
+
+<h2>6.管理员商品管理界面<br>
+![6](http://b232.photo.store.qq.com/psb?/V12o8IQi1S3wgN/OHKJw21A7VmZxYwnwePkmoVDevgj4HYEES2GAujhQvU!/b/dEopVor1EwAA&bo=rwFSAQAAAAABANo!)
+
+<h2>7.管理员用户管理界面<br>
+![7](http://b266.photo.store.qq.com/psb?/V12o8IQi1S3wgN/nDC9snLl.EMO8y*3W4w7vukqIxSGP6HkItTDxdjQnGQ!/b/dOV*kp5FLgAA&bo=rwFSAQAAAAABANo!)
+
+<h2>8.管理员商品种类管理界面<br>
+![8](http://b266.photo.store.qq.com/psb?/V12o8IQi1S3wgN/ER*3ahOx0*aqMumNH8uKUnfz*jIgy5bQeLtroLVGR5E!/b/dIoDlJ49LgAA&bo=lwFSAQAAAAABAOI!)
 
 ### 功能设计：
 Web功能设计主要关注web应用所支持的行为和功能，功能设计从用户功能设计开始，作为web功能建模的延续，以交互模型和功能模型来描述。<br>
