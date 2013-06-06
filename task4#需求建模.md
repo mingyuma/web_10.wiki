@@ -1,3 +1,10 @@
+### 任务安排：
+功能需求建模：马明宇、蒋军<br>
+内容建模：马明宇、蒋军<br>
+超文本建模：罗京、任行<br>
+展示建模：程宇<br>
+适应性建模：史勇刚<br>
+
 <h2>用例图（后台功能）：管理员登录、注销、后台商品管理、后台用户管理、后台订单管理、管理员资料修改</h2><br/>
 ![用例图（后台操作部分）](http://qpic.cn/LuRBeSOV8)
 
@@ -149,7 +156,6 @@
 ![12](http://b325.photo.store.qq.com/psb?/V14NejhW4ObfCv/PRG5SPViXIkM8SahDZMZ5GmJ5gx*UV9JaavpTxrxVi0!/b/dMmfuMEiIAAA&bo=TAUmAgAAAAADAEg!)
 
 ![13](http://b326.photo.store.qq.com/psb?/V14NejhW4ObfCv/k9I*fJgJ4DJCTC5WO7j6aLBpvcq*7wl5If*5s.pW2Wo!/b/dCtSV8JEDwAA&bo=TAUmAgAAAAADAEg!)
-
 
 
 
