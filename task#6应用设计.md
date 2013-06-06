@@ -22,6 +22,11 @@
 <h2>5.购物车管理页面<br>
 ![6](http://b232.photo.store.qq.com/psb?/V10BhPbE2oFFaB/b.tPwRGdw8Ten4d5MdngffCyqe4lmjBG82TelG4KgTU!/b/dBETUIrXFgAA&bo=IAMMAgAAAAADAAg!)
 
+<h2>展示设计———前台<br>
+
+<h2>1.管理员登陆界面<br>
+![1](http://b227.photo.store.qq.com/psb?/V12o8IQi1S3wgN/l9xWHR3BAKucj97eECd2hQfF7h21uRxmgV2kNuXktzk!/b/dAePU4fsKQAA&bo=PgHRAAAAAAABAMk!)
+
 ### 功能设计：
 Web功能设计主要关注web应用所支持的行为和功能，功能设计从用户功能设计开始，作为web功能建模的延续，以交互模型和功能模型来描述。<br>
 ### 功能设计描述：
