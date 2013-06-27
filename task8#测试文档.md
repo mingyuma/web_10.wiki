@@ -9,4 +9,14 @@
 添加到购物车<br>
 ![添加到购物车](http://qpic.cn/xeJvWwVxt)<br>
 订单管理<br>
-![订单管理](http://qpic.cn/9dWHfj3x3)
+![订单管理](http://qpic.cn/9dWHfj3x3)<br>
+管理员商品管理<br>
+![商品管理](http://qpic.cn/CwGRpawkK)<br>
+管理员订单管理<br>
+![订单管理](http://qpic.cn/BeXxKEitc)<br>
+用户管理<br>
+![用户管理](http://qpic.cn/oBcns3UKW)<br>
+添加商品<br>
+![添加商品](http://qpic.cn/CzDz1Agch)<br>
+添加用户<br>
+![添加用户](http://qpic.cn/Z4UGUPD8f)
